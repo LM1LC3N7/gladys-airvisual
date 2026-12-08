@@ -144,6 +144,6 @@ over HTTPS.
 Built after the official AirVisual API documentation and
 [pyairvisual](https://github.com/bachya/pyairvisual) (MIT, Aaron Bach), the
 Python client of Home Assistant's AirVisual integrations: endpoints, error
-messages, node answers. Its notice is in `THIRD_PARTY_NOTICES.md`. AirVisual
-and IQAir are trademarks of their owner; this connector is free and
-unofficial.
+messages, node answers. Its notice is in `THIRD_PARTY_NOTICES.md`.
+
+AirVisual and IQAir and its logo are trademarks of IQAir North America, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by IQAir North America, Inc..

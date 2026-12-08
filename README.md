@@ -67,5 +67,6 @@ builds the multi-arch image to GHCR and publishes the GitHub Release.
 
 ## License
 
-Apache-2.0 ([LICENSE](LICENSE)). AirVisual and IQAir are trademarks of their
-owner.
+Apache-2.0 ([LICENSE](LICENSE)).
+
+AirVisual and IQAir and its logo are trademarks of IQAir North America, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by IQAir North America, Inc..

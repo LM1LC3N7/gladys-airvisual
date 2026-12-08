@@ -43,6 +43,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.iqair.com/legal/terms-conditions section 2 reserves the Marks (trademarks and logos) without prior written permission; trademark notice kept
 - **SDK `^0.16.0`** (2026-11-03, migration wave 6): it adds the ai, tts and
   music types; no effect here (`poll_frequency` unused, the devices carry
   `should_poll: false`). Every feature already had a numeric `min` and `max`

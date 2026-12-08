@@ -156,5 +156,6 @@ Construit d'après la documentation officielle de l'API AirVisual et
 [pyairvisual](https://github.com/bachya/pyairvisual) (MIT, Aaron Bach), le
 client Python des intégrations AirVisual de Home Assistant : points d'accès,
 messages d'erreur, réponses des moniteurs. Sa notice est dans
-`THIRD_PARTY_NOTICES.md`. AirVisual et IQAir sont des marques de leur
-propriétaire ; ce connecteur est gratuit et non officiel.
+`THIRD_PARTY_NOTICES.md`.
+
+AirVisual and IQAir et son logo sont des marques de IQAir North America, Inc.. Cette intégration est non officielle, sans lien avec IQAir North America, Inc. ni approuvée par IQAir North America, Inc..
