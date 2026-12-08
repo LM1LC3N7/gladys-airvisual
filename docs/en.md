@@ -146,4 +146,4 @@ Built after the official AirVisual API documentation and
 Python client of Home Assistant's AirVisual integrations: endpoints, error
 messages, node answers. Its notice is in `THIRD_PARTY_NOTICES.md`.
 
-AirVisual and IQAir and its logo are trademarks of IQAir North America, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by IQAir North America, Inc..
+AirVisual and IQAir and its logo are trademarks of IQAir North America, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by IQAir North America, Inc.

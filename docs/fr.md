@@ -158,4 +158,4 @@ client Python des intégrations AirVisual de Home Assistant : points d'accès,
 messages d'erreur, réponses des moniteurs. Sa notice est dans
 `THIRD_PARTY_NOTICES.md`.
 
-AirVisual and IQAir et son logo sont des marques de IQAir North America, Inc.. Cette intégration est non officielle, sans lien avec IQAir North America, Inc. ni approuvée par IQAir North America, Inc..
+AirVisual and IQAir et son logo sont des marques de IQAir North America, Inc. Cette intégration est non officielle, sans lien avec IQAir North America, Inc. ni approuvée par IQAir North America, Inc.
