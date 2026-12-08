@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-08
+
 ## [0.1.6] - 2026-12-08
 
 ### Changed
@@ -63,7 +65,8 @@ the notes of the version's GitHub Release.
 - "Test AirVisual" button: one call to check the key, the last values of
   every location and of the monitors.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-airvisual/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-airvisual/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/LM1LC3N7/gladys-airvisual/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-airvisual/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-airvisual/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-airvisual/compare/v0.1.3...v0.1.4
